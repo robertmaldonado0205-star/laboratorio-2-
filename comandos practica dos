@@ -1,0 +1,51 @@
+Comandos usados practica 1
+1) sudo su
+2)sudo dnf upgrade 
+3)clear
+4)sudo dnf repolist
+5)sudo dnf repolist --all
+6)git clone https://github.com/aristocratos/bashtop.git
+7)cd bashtop
+8)sudo make install
+9)sudo make uninstall 
+10)sudo rm -r bashtop
+11) sudo make install
+12) ls 
+13)cd 
+14) sudo dnf autoremove -y
+
+
+Comandos usados practica 2
+1) crontab -3
+2) 0 23 * * *  dnf upgrade -y && dnf autoremove - y
+3) 0 3 * * 7 /bin/ reboot 
+4)contaba -l 
+5)ls /tmp
+6) at now +1 minute 
+7)rm -rf /tmp/*
+8) control + d
+9) date 
+10) ls tmp
+
+Comandos usados practica 3
+
+1)sudo su
+2)lsblk
+3)fdisk /dev/ nombre del disco
+4)m 
+5)n
+7)p
+12)w para guardar 
+13)lsblk
+14)mkfs.ext4 /dev/ nombre del disco 
+15) mkdir so3adrian
+16)mount /dev/ nombre del disco /home/Robert/escritorio/so3adrian
+17) CD so3adrian
+18) vi Adrián.txt
+19) CD ..
+20) umount /dev/ nombre del disco
+21) mount/dev/ nombre del disco /MNT
+22) CD ..
+23) CD MNT + ls
+
+
